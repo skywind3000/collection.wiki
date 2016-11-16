@@ -77,3 +77,7 @@ O . . . . . . . . . . . . . . .
 Your move (u:undo, q:quit): if
 ```
 
+## terminal.py
+
+Open a new terminal window and execute some commands
+
