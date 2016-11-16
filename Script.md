@@ -35,6 +35,8 @@ Example of crontab.cfg:
 #0/2 * * * *    echo "JOB2" >> /home/skywind/output.log
 #0/7 * * * *    echo "JOB3" >> /home/skywind/output.log
 #48 22 * 10 1   echo "monday" >> /home/skywind/output.log
+@reboot		echo "REBOOT" >> /home/skywind/output.out
+@shutdown       echo "SHUTDOWN" >> /home/skywind/output.log
 ```
 
 usage:
