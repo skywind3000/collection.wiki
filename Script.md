@@ -52,3 +52,4 @@ $ python crond.py -f crontab.cfg -l /var/log/crontab.log
 - Dump word list in `.WTB` (WeiQuXing Word List）.
 
 
+## gobang.py
