@@ -53,3 +53,27 @@ $ python crond.py -f crontab.cfg -l /var/log/crontab.log
 
 
 ## gobang.py
+
+A terminal gobang game with artificial intelligence in 900 lines
+
+```text
+<ROUND 6>
+  A B C D E F G H I J K L M N O
+A . . . . . . . . . . . . . . .
+B . . . . . . . . . . . . . . .
+C . . . . . . . . . . . . . . .
+D . . . . . . . . . . . . . . .
+E . . . . . . . . . . . . . . .
+F . . . . . . . . X . . . . . .
+G . . . . . . X O O O O X . . .
+H . . . . . . O O X . . . . . .
+I . . . . . . . X X . . . . . .
+J . . . . . . . . . . . . . . .
+K . . . . . . . . . . . . . . .
+L . . . . . . . . . . . . . . .
+M . . . . . . . . . . . . . . .
+N . . . . . . . . . . . . . . .
+O . . . . . . . . . . . . . . .
+Your move (u:undo, q:quit): if
+```
+
