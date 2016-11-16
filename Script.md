@@ -81,3 +81,26 @@ Your move (u:undo, q:quit): if
 
 Open a new terminal window and execute some commands
 
+Windows: open a new cmd window to execute command and pause after finish
+
+	python terminal.py --wait dir d:\
+
+Ubuntu: open a new window (xterm by default) to execute command
+
+	python terminal.py --wait ls -la
+	
+Ubuntu: open a new gnome-terminal to execute command
+
+	python terminal.py -m gnome-terminal --wait ls -la
+
+Mac OS X: Open a new Terminal.app window to execute command:
+
+	python terminal.py --wait ls -la
+
+Cygwin: open cygwin bash window in win32:
+
+	python terminal.py --wait -c c:\cygwin -m bash ls -la
+
+Cygwin: open cmd window to run win32 command from cygwin:
+
+	python terminal.py --wait -m cmd dir
