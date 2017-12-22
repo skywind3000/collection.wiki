@@ -1,6 +1,6 @@
 ## crond.py
 
-Yet another crond implementation in pure python. It's very handy and useful when you want a independent crond scheduler, or you don't want to disturb system builtin crontab (eg, some nas/embed linux won't let you do this), or maybe you just want a crontab on windows.
+Yet another crond implementation in pure python. It's very handy and useful when you want a independent crond scheduler, or to prevent mingle with with posix crontab (eg, modifying crontab is inhibited in some NAS or Embedded Linux), or maybe you just want a crontab on windows.
 
 Example of crontab.cfg:
 
